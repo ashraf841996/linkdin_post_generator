@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F4F2EE;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F9F8F6;
+  --color-hairline: #DFDDD8;
+  --color-ink: #191919;
+  --color-ink-secondary: #5E5E5E;
+  --color-ink-muted: #666666;
+  --color-linkedin: #0A66C2;
+  --color-linkedin-hover: #004182;
+  --color-linkedin-tint: #EBF4FD;
+  --color-linkedin-border: #C4DDF7;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.template-strip::-webkit-scrollbar {
+  height: 5px;
+}
+
+.template-strip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.template-strip::-webkit-scrollbar-thumb {
+  background: #D0CEC9;
+  border-radius: 9999px;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LinkedIn Post Generator",
+  "description": "Compose and preview high-signal LinkedIn posts from reusable hook templates with a realistic feed card mockup and fold preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
